@@ -1,4 +1,3 @@
-@'
 # Assignment 3: Payroll Management System
 
 Full-stack Payroll Management application supporting employee records, salary structures, and monthly transactional payroll runs with payslip generation.
